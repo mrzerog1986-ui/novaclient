@@ -20,11 +20,17 @@
         <h1>Willkommen bei NovaClient</h1>
         <p>Mehr FPS · Schnellere Weltladung · Server-Funktionen</p>
         <input id="username" placeholder="Dein Minecraft-Name" />
-        <select id="version">
-          <option>1.21.1</option>
-          <option>1.20.4</option>
-          <option>1.8.9</option>
-        </select>
+        <div class="version-picker">
+          <input id="version-search" placeholder="Version suchen (z.B. 1.8.9)" autocomplete="off" />
+          <div class="type-filters">
+            <button class="filter active" data-type="release">Release</button>
+            <button class="filter" data-type="snapshot">Snapshot</button>
+            <button class="filter" data-type="old_beta">Beta</button>
+            <button class="filter" data-type="old_alpha">Alpha</button>
+            <button class="filter" data-type="all">Alle</button>
+          </div>
+          <select id="version" size="8"></select>
+        </div>
         <button id="play" class="play-btn">SPIELEN</button>
         <div id="progress-bar"><div id="progress-fill"></div></div>
       </div>
