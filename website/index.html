@@ -1,71 +1,104 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>NovaClient – Der bessere Minecraft Client</title>
-  <link rel="stylesheet" href="style.css" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NovaClient – Der schnellste Minecraft Launcher</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: #0d0b14;
+    color: #e8e6f0;
+    font-family: 'Segoe UI', sans-serif;
+    min-height: 100vh;
+  }
+  a { text-decoration: none; color: inherit; }
+  nav {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 20px 60px; background: rgba(13,11,20,0.85);
+    position: sticky; top: 0; backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(139,92,246,0.15);
+    z-index: 10;
+  }
+  .logo { font-size: 24px; font-weight: 700; color: #a78bfa; }
+  .logo span { color: #fff; }
+  nav .links a { margin-left: 28px; color: #b7b3c9; font-size: 15px; transition: color .2s; }
+  nav .links a:hover { color: #a78bfa; }
+  .hero {
+    text-align: center; padding: 120px 20px 90px;
+    background: radial-gradient(ellipse at top, rgba(139,92,246,0.18), transparent 65%);
+  }
+  .hero h1 { font-size: 56px; font-weight: 800; }
+  .hero h1 span { color: #a78bfa; }
+  .hero p { margin: 20px auto 40px; max-width: 620px; color: #b7b3c9; font-size: 19px; }
+  .btn {
+    display: inline-block; padding: 16px 44px; border-radius: 12px;
+    font-size: 18px; font-weight: 600; transition: all .2s;
+  }
+  .btn-primary {
+    background: linear-gradient(135deg, #8b5cf6, #6d28d9); color: #fff;
+    box-shadow: 0 8px 30px rgba(139,92,246,0.4);
+  }
+  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 12px 40px rgba(139,92,246,0.55); }
+  .btn-secondary {
+    margin-left: 14px; border: 1px solid rgba(139,92,246,0.4); color: #c4b5fd;
+  }
+  .btn-secondary:hover { background: rgba(139,92,246,0.12); }
+  .dl-hint { margin-top: 16px; font-size: 13px; color: #7d7891; }
+  .features { max-width: 1100px; margin: 0 auto; padding: 60px 20px 100px;
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
+  .card {
+    background: #161320; border: 1px solid rgba(139,92,246,0.15);
+    border-radius: 16px; padding: 32px; transition: all .2s;
+  }
+  .card:hover { border-color: rgba(139,92,246,0.5); transform: translateY(-4px); }
+  .card h3 { color: #a78bfa; margin-bottom: 12px; font-size: 20px; }
+  .card p { color: #b7b3c9; line-height: 1.6; }
+  .icon { font-size: 34px; margin-bottom: 16px; }
+  footer { text-align: center; padding: 40px; color: #5f5a73; font-size: 14px;
+    border-top: 1px solid rgba(139,92,246,0.1); }
+</style>
 </head>
 <body>
-  <nav class="navbar">
-    <div class="logo">Nova<span>Client</span></div>
-    <ul class="nav-links">
-      <li><a href="#features">Features</a></li>
-      <li><a href="#download">Download</a></li>
-      <li><a href="#faq">FAQ</a></li>
-    </ul>
-    <a href="#download" class="btn btn-primary nav-cta">Download</a>
-  </nav>
+<nav>
+  <div class="logo">Nova<span>Client</span></div>
+  <div class="links">
+    <a href="#features">Features</a>
+    <a href="#download">Download</a>
+  </div>
+</nav>
 
-  <header class="hero">
-    <h1>Der nächste Level<br /><span>Minecraft Client</span></h1>
-    <p>Alle Mods. Ein Client. Komplett kostenlos – mit modernem Interface, HUD-Mods und{' '}besser Performance.</p>
-    <div class="hero-buttons">
-      <a href="#download" class="btn btn-primary btn-lg">Jetzt herunterladen</a>
-      <a href="#features" class="btn btn-ghost btn-lg">Features ansehen</a>
-    </div>
-    <div class="hero-stats">
-      <div><strong>100%</strong><span>kostenlos</span></div>
-      <div><strong>10+</strong><span>Mods integriert</span></div>
-      <div><strong>1.21.x</strong><span>unterstützt</span></div>
-    </div>
-  </header>
+<section class="hero" id="download">
+  <h1>Nova<span>Client</span></h1>
+  <p>Der standalone Minecraft-Launcher: alle Versionen von Alpha bis neu, schneller Welten-/Server-Load und massig FPS – alles in einem.</p>
+  <a class="btn btn-primary" href="https://github.com/mrzerog1986-ui/novaclient/releases/latest/download/NovaClient-Setup.exe">⬇ Für Windows herunterladen</a>
+  <a class="btn btn-secondary" href="https://github.com/mrzerog1986-ui/novaclient/releases">Alle Versionen</a>
+  <div class="dl-hint">Windows 10 / 11 · Kostenlos · Kein Mod nötig</div>
+</section>
 
-  <section id="features" class="features">
-    <h2>Alles, was du brauchst</h2>
-    <div class="feature-grid">
-      <div class="feature-card"><div class="icon">🎮</div><h3>Mod-Menü</h3><p>Aktiviere und konfiguriere alle Mods direkt im Spiel – ohne Umwege.</p></div>
-      <div class="feature-card"><div class="icon">📊</div><h3>FPS &amp; Stats HUD</h3><p>FPS-Display, Keystrokes, CPS-Counter und Ping, frei positionierbar.</p></div>
-      <div class="feature-card"><div class="icon">⚡</div><h3>ToggleSprint</h3><p>Dauersprint per Tastendruck – voll konfigurierbar.</p></div>
-      <div class="feature-card"><div class="icon">🌙</div><h3>Fullbright</h3><p>Volle Helligkeit in Höhlen und bei Nacht, ohne额外的 Mods.</p></div>
-      <div class="feature-card"><div class="icon">🔍</div><h3>Zoom</h3><p>Sanfter Kamerazoom mit einer Taste – smooth und anpassbar.</p></div>
-      <div class="feature-card"><div class="icon">🚀</div><h3>Performance</h3><p>Optimierte Renderpfade für mehr FPS auf jedem System.</p></div>
-    </div>
-  </section>
+<section class="features" id="features">
+  <div class="card">
+    <div class="icon">⚡</div>
+    <h3>Mehr FPS</h3>
+    <p>Optimierte Start-Parameter für maximale Framerate – auch auf schwächeren PCs flüssig spielen.</p>
+  </div>
+  <div class="card">
+    <div class="icon">🌍</div>
+    <h3>Schnellere Welten</h3>
+    <p>Welten und Server laden spürbar schneller – weniger Warten, mehr Spielen.</p>
+  </div>
+  <div class="card">
+    <div class="icon">📦</div>
+    <h3>Alle MC-Versionen</h3>
+    <p>Von der ältesten Alpha bis zur neuesten Release – jede Version direkt im Launcher wählbar.</p>
+  </div>
+  <div class="card">
+    <div class="icon">🎨</div>
+    <h3>Moderne Oberfläche</h3>
+    <p>Dunkles Design mit lila Akzent – sauber, schnell und einfach bedienbar wie NoRisk.</p>
+  </div>
+</section>
 
-  <section id="download" class="download">
-    <h2>Bereit für Nova?</h2>
-    <p>Lade den Launcher herunter und starte in unter einer Minute.</p>
-    <div class="download-buttons">
-      <a href="#" class="btn btn-primary btn-lg">⬇ Windows</a>
-      <a href="#" class="btn btn-ghost btn-lg">⬇ macOS</a>
-      <a href="#" class="btn btn-ghost btn-lg">⬇ Linux</a>
-    </div>
-    <p class="note">Windows- und macOS-Builds folgen mit dem ersten Release.</p>
-  </section>
-
-  <section id="faq" class="faq">
-    <h2>Häufige Fragen</h2>
-    <details><summary>Ist NovaClient kostenlos?</summary><p>Ja, vollständig kostenlos und Open Source.</p></details>
-    <details><summary>Ist NovaClient erlaubt auf Servern?</summary><p>NovaClient enthält keine unfair-vorteilhaften Features. Beachte dennoch die Regeln deines Servers.</p></details>
-    <details><summary>Welche Minecraft-Version wird unterstützt?</summary><p>Aktuell Minecraft 1.21.x (Fabric). Weitere Versionen sind geplant.</p></details>
-    <details><summary>Ist NovaClient von Mojang?</summary><p>Nein. NovaClient ist ein Community-Projekt und nicht mit Mojang oder Microsoft affiliiert.</p></details>
-  </section>
-
-  <footer>
-    <p>© 2027 NovaClient · Nicht mit Mojang oder Microsoft affiliiert</p>
-  </footer>
-
-  <script src="script.js"></script>
+<footer>© 2027 NovaClient · Nicht mit Mojang/Microsoft verbunden</footer>
 </body>
 </html>
