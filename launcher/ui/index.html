@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <title>NovaClient</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <nav id="sidebar">
+      <div class="logo">NOVA<span>CLIENT</span></div>
+      <button class="active">🏠 Start</button>
+      <button>🎮 Spiele</button>
+      <button>⚙️ Module</button>
+      <button>👤 Account</button>
+      <button>💬 Community</button>
+    </nav>
+    <main>
+      <div class="hero">
+        <h1>Willkommen bei NovaClient</h1>
+        <p>Mehr FPS · Schnellere Weltladung · Server-Funktionen</p>
+        <input id="username" placeholder="Dein Minecraft-Name" />
+        <select id="version">
+          <option>1.21.1</option>
+          <option>1.20.4</option>
+          <option>1.8.9</option>
+        </select>
+        <button id="play" class="play-btn">SPIELEN</button>
+        <div id="progress-bar"><div id="progress-fill"></div></div>
+      </div>
+      <div class="stats">
+        <div class="card"><h2>+120%</h2><p>Mehr FPS</p></div>
+        <div class="card"><h2>2x</h2><p>Schnellere Weltladung</p></div>
+        <div class="card"><h2>25+</h2><p>Module</p></div>
+      </div>
+    </main>
+  </div>
+  <script src="renderer.js"></script>
+</body>
+</html>

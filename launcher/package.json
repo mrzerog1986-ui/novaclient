@@ -1,0 +1,17 @@
+{
+  "name": "novaclient-launcher",
+  "version": "1.0.0",
+  "description": "NovaClient – Standalone Minecraft Launcher mit Performance-Boost",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win --mac --linux"
+  },
+  "devDependencies": {
+    "electron": "^30.0.0",
+    "electron-builder": "^24.0.0"
+  },
+  "dependencies": {
+    "minecraft-launcher-core": "^3.18.0"
+  }
+}
